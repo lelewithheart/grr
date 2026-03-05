@@ -1,0 +1,20 @@
+{
+  "name": "gemlifesmp-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for GemLifeSMP (tickets, announcements, giveaways) using discord.js v14",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node scripts/deploy-commands.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "fs-extra": "^11.2.0",
+    "ms": "^2.1.3"
+  }
+}
